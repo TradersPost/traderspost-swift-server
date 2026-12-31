@@ -1,0 +1,13 @@
+{
+    "name": "traderspost-swift-server",
+    "description": "The server of a trading app on TradersPost, in Swift",
+    "server": {
+        "language": "swift",
+        "folder": ".",
+        "install": ["swift", "package", "resolve"],
+        "start": ["swift", "run", "--quiet", "Main"],
+        "demo": ["swift", "run", "--quiet", "Main", "--demo"],
+        "test": ["swift", "test"],
+        "nameIn": ["Package.swift", "Sources/App/App.swift", "README.md"]
+    }
+}
