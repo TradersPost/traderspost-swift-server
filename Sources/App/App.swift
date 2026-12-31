@@ -27,8 +27,14 @@ func makeRouter(
     registeredSeconds: Int = Gate.registeredSeconds
 ) -> Router<BasicRequestContext> {
     let gate = Gate(
-        api: api, address: address, name: "traderspost-swift-server", clientAddresses: clientAddresses, http: http,
-        allowed: allowed, registeredSeconds: registeredSeconds)
+        api: api,
+        address: address,
+        name: "traderspost-swift-server",
+        clientAddresses: clientAddresses,
+        http: http,
+        allowed: allowed,
+        registeredSeconds: registeredSeconds
+    )
     let router = Router()
     // Any page may ask, as only the client has a token. There are no cookies.
     router.add(
@@ -82,7 +88,11 @@ func makeHTTPClient() -> HTTPClient {
 public struct Settings: Sendable {
     /// Where a sign-in may go back to: the client of this app, in a browser on this computer and on a phone. The last is the
     /// `scheme` in its app.json.
-    static let clientAddresses = "http://localhost/ http://127.0.0.1/ com.example.traderspostswiftserver://signed-in"
+    static let clientAddresses = [
+        "http://localhost/",
+        "http://127.0.0.1/",
+        "com.example.traderspostswiftserver://signed-in",
+    ]
 
     let host: String
     let port: Int
@@ -105,7 +115,7 @@ public struct Settings: Sendable {
         self.port = port
         host = variable("HOST") ?? "127.0.0.1"
         address = variable("ADDRESS") ?? "http://127.0.0.1:\(port)"
-        clientAddresses = (variable("CLIENT_ADDRESSES") ?? Self.clientAddresses).split(separator: " ").map(String.init)
+        clientAddresses = variable("CLIENT_ADDRESSES")?.split(separator: " ").map(String.init) ?? Self.clientAddresses
     }
 
     struct Unusable: Error, CustomStringConvertible {
