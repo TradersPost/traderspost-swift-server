@@ -1,5 +1,5 @@
 {
-  "originHash" : "6117eae16ae66bb8c2d4b7bfea79b002a52fcfde24ad39f85d67775f234b36c7",
+  "originHash" : "57c2b1e74a3e3fe0cb484755ef7f7300ab4ac641c40c1c5323b97104f0cac8e1",
   "pins" : [
     {
       "identity" : "async-http-client",
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/hummingbird-project/hummingbird",
       "state" : {
-        "revision" : "d1ce7bbd2f1b17f22031ca4c0daeb39eff07a92e",
-        "version" : "2.21.1"
+        "revision" : "a2ed0a0294de56e18ba55344eafc801a7a385a90",
+        "version" : "2.22.0"
       }
     },
     {
@@ -105,8 +105,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/apple/swift-distributed-tracing.git",
       "state" : {
-        "revision" : "dc4030184203ffafbb2ec614352487235d747fe0",
-        "version" : "1.4.1"
+        "revision" : "d9acf0253296504eb10d8f961ed79b8dddf83ac2",
+        "version" : "1.8.0"
       }
     },
     {
@@ -204,8 +204,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/apple/swift-service-context.git",
       "state" : {
-        "revision" : "d0997351b0c7779017f88e7a93bc30a1878d7f29",
-        "version" : "1.3.0"
+        "revision" : "853ba3d9ce78851b9cc20108e8bd4f13f7fa546c",
+        "version" : "1.5.1"
       }
     },
     {
@@ -224,6 +224,15 @@
       "state" : {
         "revision" : "0b30161977799fd949f7f6848586b82ff6764f73",
         "version" : "1.6.6"
+      }
+    },
+    {
+      "identity" : "traderspost-swift-relay",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/TradersPost/traderspost-swift-relay",
+      "state" : {
+        "revision" : "d3385af0e4508781cae90b86e1fe3d712355e408",
+        "version" : "0.1.0"
       }
     },
     {

@@ -6,7 +6,7 @@ let package = Package(
     name: "traderspost-swift-server",
     platforms: [.macOS(.v14)],
     dependencies: [
-        .package(name: "traderspost-swift-relay", path: "../swiftrelay"),
+        .package(url: "https://github.com/TradersPost/traderspost-swift-relay", .upToNextMinor(from: "0.1.0")),
         .package(url: "https://github.com/TradersPost/traderspost-swift-sdk", .upToNextMinor(from: "0.7.0")),
         .package(url: "https://github.com/vapor/postgres-nio", from: "1.25.0"),
         .package(url: "https://github.com/apple/swift-nio-ssl", from: "2.30.0"),
